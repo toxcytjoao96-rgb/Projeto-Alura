@@ -1,0 +1,39 @@
+[
+{
+    "nome" :"JavaScript",
+    "descrição": "o Js é a linguaguem da web",
+    "ano":1995,
+    "link":"https://developer.mozilla.org/pt-BR/docs/Web/JavaScript "
+},
+
+{
+    "nome":"Python",
+    "descrição": "o Phyton  é a linguaguem da Ciencia de dados e Ia",
+    "ano":1991,
+    "link":"https://docs.python.org/3/"
+},
+{
+    "nome": "Java",
+    "descrição": "Java é uma linguagem de programação orientada a objetos, amplamente utilizada para aplicações corporativas e Android.",
+    "ano": 1995,
+    "link": "https://www.java.com/pt-br/docs/"
+},
+{
+    "nome": "C#",
+    "descrição": "C# é uma linguagem de programação desenvolvida pela Microsoft, popular para desenvolvimento de aplicações Windows, web e jogos (Unity).",
+    "ano": 2000,
+    "link": "https://docs.microsoft.com/pt-br/dotnet/csharp/"
+},
+{
+    "nome": "Ruby",
+    "descrição": "Ruby é uma linguagem de programação dinâmica, de código aberto, com foco na simplicidade e produtividade, famosa pelo framework Ruby on Rails.",
+    "ano": 1995,
+    "link": "https://www.ruby-lang.org/pt/documentation/"
+},
+{
+    "nome": "PHP",
+    "descrição": "PHP é uma linguagem de script de uso geral, especialmente adequada para desenvolvimento web e pode ser incorporada em HTML.",
+    "ano": 1994,
+    "link": "https://www.php.net/docs.php"
+}
+]
